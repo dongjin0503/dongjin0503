@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 바깥 테두리 -->
+  <rect x="4" y="4" width="892" height="192" rx="18"
+        fill="url(#bg)" stroke="#60a5fa" stroke-width="3"/>
+  <!-- 안쪽 점선 테두리 -->
+  <rect x="18" y="18" width="864" height="164" rx="12"
+        fill="none" stroke="#60a5fa" stroke-opacity="0.4"
+        stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- 메인 문구 -->
+  <text x="450" y="102" text-anchor="middle"
+        font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="800" fill="#ffffff">Hi, I'm Hyunsu Seo</text>
+  <!-- 서브 문구 -->
+  <text x="450" y="148" text-anchor="middle"
+        font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="22" letter-spacing="3" fill="#93c5fd">BACKEND DEVELOPER · JAVA / SPRING</text>
+</svg>
