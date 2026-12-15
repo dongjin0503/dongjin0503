@@ -44,7 +44,7 @@
 
 | 프로젝트 | 설명 | 담당 | 스택 |
 |---|---|---|---|
-| [**Silhouette**](https://github.com/dongjin0503/Silhouette) | 블라인드 매칭 소개팅 서비스 · [silhouette.love](https://silhouette.love) | LiveKit 라이브 방송, Git 관리 | Spring Boot, React, Oracle, GCP |
+| [**Silhouette**](https://github.com/dongjin0503/Silhouette) | 블라인드&이상형 매칭 소개팅 서비스 · [silhouette.love](https://silhouette.love) | LiveKit 라이브 방송, Git 관리 | Spring Boot, React, Oracle, GCP |
 | **짠내맵** | 카카오맵 기반 착한가격업소 지도 | 모임 채팅(STOMP), 북마크, 자유게시판 | Spring MVC, JSP, Oracle |
 
 ---
