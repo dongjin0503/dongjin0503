@@ -3,8 +3,8 @@
 # 👋 Hi, I'm Hyunsu Seo
 ### Backend Developer · Java / Spring
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://silhouette.love)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dongjin050312@gmail.com)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](포트폴리오_사이트_주소) -->
+[![Email](https://img.shields.io/badge/dongjin050312@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dongjin050312@gmail.com)
 
 </div>
 
