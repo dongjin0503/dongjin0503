@@ -3,14 +3,14 @@
 # 👋 Hi, I'm Hyunsu Seo
 ### Backend Developer · Java / Spring
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](포트폴리오_사이트_주소)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:네이메일@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white)](https://silhouette.love)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dongjin050312@gmail.com)
 
 </div>
 
 ---
 
-## 🛠 Tech Stacks
+## Tech Stacks
 
 **Backend**  
 <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
@@ -41,7 +41,7 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | 프로젝트 | 설명 | 담당 | 스택 |
 |---|---|---|---|
@@ -50,9 +50,9 @@
 
 ---
 
-## 📊 Stats
+## Stats
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=네아이디&show_icons=true&theme=default" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=네아이디&layout=compact" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api?username=dongjin0503&show_icons=true&theme=default" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dongjin0503&layout=compact" height="160"/>
 </div>
